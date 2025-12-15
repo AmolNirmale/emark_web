@@ -1,0 +1,43 @@
+{
+  "annotations": {
+    "changelogDate": "20251215123442"
+  },
+  "applications": ["myApp", "emarket"],
+  "clientRootFolder": "emarket",
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "stockId",
+      "fieldType": "UUID",
+      "fieldValidateRules": ["required", "unique"]
+    },
+    {
+      "fieldName": "stockAvailable",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "quanity",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "color",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "cashonly",
+      "fieldType": "String"
+    }
+  ],
+  "microserviceName": "emarket",
+  "name": "StockDetails",
+  "relationships": [
+    {
+      "otherEntityName": "productDetails",
+      "otherEntityRelationshipName": "stockDetails",
+      "relationshipName": "productDetails",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-one"
+    }
+  ],
+  "searchEngine": "no"
+}

@@ -1,0 +1,50 @@
+
+application {
+  config {
+    baseName myApp
+    applicationType gateway
+    packageName com.mitech
+    authenticationType jwt
+    prodDatabaseType mysql
+    clientFramework react
+  }
+  entities *
+}
+
+application {
+  config {
+    baseName emarket
+    applicationType microservice
+    packageName com.mitech
+    authenticationType jwt
+    prodDatabaseType mysql
+  }
+  entities ProductDetails, StockDetails
+}
+
+
+
+entity ProductDetails {
+ id UUID required unique,
+ productDescription String,
+		 productName String required,
+		 productCategory String,
+		 pictureAvailable Boolean,
+		 productPrice Double,
+         productImage String,
+         stockId String,
+        }
+
+entity StockDetails {
+ stockId UUID required unique,
+ stockAvailable Boolean,
+ quanity String,
+ color String,
+ cashonly String
+}
+
+
+
+relationship OneToOne {
+  StockDetails to ProductDetails
+}

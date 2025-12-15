@@ -1,0 +1,56 @@
+{
+  "annotations": {
+    "changelogDate": "20251215123342"
+  },
+  "applications": ["myApp", "emarket"],
+  "clientRootFolder": "emarket",
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "id",
+      "fieldType": "UUID",
+      "fieldValidateRules": ["required", "unique"]
+    },
+    {
+      "fieldName": "productDescription",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "productName",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "productCategory",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "pictureAvailable",
+      "fieldType": "Boolean"
+    },
+    {
+      "fieldName": "productPrice",
+      "fieldType": "Double"
+    },
+    {
+      "fieldName": "productImage",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "stockId",
+      "fieldType": "String"
+    }
+  ],
+  "microserviceName": "emarket",
+  "name": "ProductDetails",
+  "relationships": [
+    {
+      "otherEntityName": "stockDetails",
+      "otherEntityRelationshipName": "productDetails",
+      "relationshipName": "stockDetails",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-one"
+    }
+  ],
+  "searchEngine": "no"
+}
