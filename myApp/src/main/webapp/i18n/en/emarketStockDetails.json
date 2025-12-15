@@ -1,0 +1,33 @@
+{
+  "myApp": {
+    "emarketStockDetails": {
+      "home": {
+        "title": "Stock Details",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Stock Details",
+        "createOrEditLabel": "Create or edit a Stock Details",
+        "notFound": "No Stock Details found"
+      },
+      "delete": {
+        "question": "Are you sure you want to delete Stock Details {{ id }}?"
+      },
+      "detail": {
+        "title": "Stock Details"
+      },
+      "id": "ID",
+      "stockId": "Stock Id",
+      "stockAvailable": "Stock Available",
+      "quanity": "Quanity",
+      "color": "Color",
+      "cashonly": "Cashonly",
+      "productDetails": "Product Details"
+    }
+  },
+  "emarketApp": {
+    "emarketStockDetails": {
+      "created": "A new Stock Details is created with identifier {{ param }}",
+      "updated": "A Stock Details is updated with identifier {{ param }}",
+      "deleted": "A Stock Details is deleted with identifier {{ param }}"
+    }
+  }
+}

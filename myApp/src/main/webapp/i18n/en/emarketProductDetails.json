@@ -1,0 +1,35 @@
+{
+  "myApp": {
+    "emarketProductDetails": {
+      "home": {
+        "title": "Product Details",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Product Details",
+        "createOrEditLabel": "Create or edit a Product Details",
+        "notFound": "No Product Details found"
+      },
+      "delete": {
+        "question": "Are you sure you want to delete Product Details {{ id }}?"
+      },
+      "detail": {
+        "title": "Product Details"
+      },
+      "id": "Id",
+      "productDescription": "Product Description",
+      "productName": "Product Name",
+      "productCategory": "Product Category",
+      "pictureAvailable": "Picture Available",
+      "productPrice": "Product Price",
+      "productImage": "Product Image",
+      "stockId": "Stock Id",
+      "stockDetails": "Stock Details"
+    }
+  },
+  "emarketApp": {
+    "emarketProductDetails": {
+      "created": "A new Product Details is created with identifier {{ param }}",
+      "updated": "A Product Details is updated with identifier {{ param }}",
+      "deleted": "A Product Details is deleted with identifier {{ param }}"
+    }
+  }
+}

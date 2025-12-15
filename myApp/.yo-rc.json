@@ -1,0 +1,27 @@
+{
+  "generator-jhipster": {
+    "applicationIndex": 0,
+    "applicationType": "gateway",
+    "applications": {
+      "emarket": {
+        "applicationIndex": 1
+      }
+    },
+    "authenticationType": "jwt",
+    "baseName": "myApp",
+    "clientFramework": "react",
+    "devServerPort": 9060,
+    "entities": ["ProductDetails", "StockDetails"],
+    "jhipsterVersion": "9.0.0-beta.0",
+    "jwtSecretKey": "N2ZlYzgxOTQ5NmFlZDc1ZTZhYzRkN2YyOWYwMWRhYzEwZjVhYmM1NmVlZjc3YzRjNDNiZDJjOTIwMjgzYTA3MDUzMmIxOGQzZTEwYjdjODBhNDIyNjBjMzhmZDQ5YWY4OGIxZGYyNGZkNzYwMjQ3NzQzYjQyMjQyYWI2MDU1NjQ=",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1765802082000,
+    "monorepository": true,
+    "nativeLanguage": "en",
+    "packageName": "com.mitech",
+    "prodDatabaseType": "mysql",
+    "reactive": true,
+    "serverPort": 8080,
+    "skipCommitHook": true
+  }
+}

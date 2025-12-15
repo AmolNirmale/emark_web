@@ -1,6 +1,7 @@
 {
   "generator-jhipster": {
     "applicationType": "microservice",
+    "appsFolders": ["myApp", "emarket"],
     "authenticationType": "jwt",
     "baseName": "emarket",
     "blueprints": [],
@@ -9,6 +10,7 @@
     "clientFramework": "angular",
     "creationTimestamp": 1765801584171,
     "databaseType": "sql",
+    "deploymentType": "none",
     "devDatabaseType": "mysql",
     "enableHibernateCache": true,
     "enableSwaggerCodegen": "true",
